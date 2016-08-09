@@ -1,0 +1,3 @@
+Welcome to the Hello-World wiki!
+
+HelloWorld is a digital marketing solutions company working with the world’s leading brands across all industry verticals. Founded in 1999, HelloWorld is one of the largest independent digital solution providers, administering 4x more promotions five years running than the next company in the U.S., and has worked across 44 countries for clients such as Coca-Cola, Microsoft, the Gap and Procter & Gamble. HelloWorld has offices in Detroit, New York, Chicago, Los Angeles and Seattle.
